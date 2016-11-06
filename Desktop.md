@@ -1,4 +1,4 @@
-Freedesktop.org-compliant basic desktop icon functionalities.
+Freedesktop.org-compliant desktop icons.
 
 ```lua
 freedesktop.desktop.add_icons(args)
