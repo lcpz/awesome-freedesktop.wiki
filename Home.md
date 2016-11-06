@@ -26,5 +26,5 @@ local freedesktop = require("freedesktop")
 
 Then check out the submodules you want:
 
-- [Menu](https://github.com/copycat-killer/awesome-freedesktop/wiki/Menu)
 - [Desktop icons](https://github.com/copycat-killer/awesome-freedesktop/wiki/Desktop)
+- [Menu](https://github.com/copycat-killer/awesome-freedesktop/wiki/Menu)
