@@ -1,0 +1,1 @@
+[Home](https://github.com/copycat-killer/awesome-freedesktop/wiki) • [Desktop icons](https://github.com/copycat-killer/awesome-freedesktop/wiki/Desktop) • [Menu](https://github.com/copycat-killer/awesome-freedesktop/wiki/Menu)
