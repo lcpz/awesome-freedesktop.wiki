@@ -16,7 +16,7 @@ theme.icon_theme = "Adwaita"
 Then, add the following to your `rc.lua`:
 
 ```lua
-for s = 1, screen.count() do
+for s in screen do
     freedesktop.desktop.add_icons({screen = s})
 end
 ```
