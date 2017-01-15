@@ -6,10 +6,16 @@ Usage
 -----
 
 ```lua
-mymainmenu = freedesktop.menu.build(args) -- this is an awful.menu
+mymainmenu = freedesktop.menu.build() -- this is an awful.menu
 ```
 
-The input variable `args` is a table and optional. It can contain 2 tables, `before` and `after`, which represent the entries to put before and after the retrieved ones.
+### Input table
+
+Variable | Meaning | Type | Default
+--- | --- | --- | ---
+`icon_size` | Icons size | int | 16
+`before` | Entries to put before the retrieved ones| table | empty table
+`after` | Entries to put after the retrieved ones| table | empty table
 
 ## Examples
 
