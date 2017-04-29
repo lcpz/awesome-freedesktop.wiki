@@ -14,8 +14,9 @@ mymainmenu = freedesktop.menu.build() -- this is an awful.menu
 Variable | Meaning | Type | Default
 --- | --- | --- | ---
 `icon_size` | Icons size | int | 16
-`before` | Entries to put before the retrieved ones| table | empty table
-`after` | Entries to put after the retrieved ones| table | empty table
+`before` | Entries to put before the retrieved ones | table | empty table
+`after` | Entries to put after the retrieved ones | table | empty table
+`skip_items` | [Entries not to be retrieved](https://github.com/copycat-killer/awesome-freedesktop/pull/3) | table | empty table
 
 ## Examples
 
