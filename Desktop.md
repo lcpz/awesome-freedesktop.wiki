@@ -29,10 +29,10 @@ Variable | Meaning | Type | Default
 `dir` | Directory to lookup | string | "~/Desktop"
 `showlabels` | Define whether to show labels or not | booblean | true
 `open_with` | Define file manager to use | string | "xdg_open"
-`baseicons` | Base icons to show | table | see [default base icons](https://github.com/copycat-killer/awesome-freedesktop/wiki/Desktop#base-icons)
-`iconsize` | Icons size  | table | see [default icons size](https://github.com/copycat-killer/awesome-freedesktop/wiki/Desktop#icons-size)
-`labelsize` | Labels size | table | see [default labels size](https://github.com/copycat-killer/awesome-freedesktop/wiki/Desktop#labels-size)
-`margin` | Margin between icons | table | see [default margin size](https://github.com/copycat-killer/awesome-freedesktop/wiki/Desktop#margin)
+`baseicons` | Base icons to show | table | see [default base icons](https://github.com/lcpz/awesome-freedesktop/wiki/Desktop#base-icons)
+`iconsize` | Icons size  | table | see [default icons size](https://github.com/lcpz/awesome-freedesktop/wiki/Desktop#icons-size)
+`labelsize` | Labels size | table | see [default labels size](https://github.com/lcpz/awesome-freedesktop/wiki/Desktop#labels-size)
+`margin` | Margin between icons | table | see [default margin size](https://github.com/lcpz/awesome-freedesktop/wiki/Desktop#margin)
 
 Default tables
 --------------
