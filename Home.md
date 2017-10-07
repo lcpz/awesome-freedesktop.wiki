@@ -10,7 +10,7 @@ Installation
 ### Other distributions
 
 ```shell
-git clone https://github.com/copycat-killer/awesome-freedesktop.git ~/.config/awesome/freedesktop
+git clone https://github.com/lcpz/awesome-freedesktop.git ~/.config/awesome/freedesktop
 ```
 
 Also available via [LuaRocks](https://luarocks.org/modules/copycat-killer/awesome-freedesktop).
@@ -26,5 +26,5 @@ local freedesktop = require("freedesktop")
 
 Then check out the submodules you want:
 
-- [Desktop icons](https://github.com/copycat-killer/awesome-freedesktop/wiki/Desktop)
-- [Menu](https://github.com/copycat-killer/awesome-freedesktop/wiki/Menu)
+- [Desktop icons](https://github.com/lcpz/awesome-freedesktop/wiki/Desktop)
+- [Menu](https://github.com/lcpz/awesome-freedesktop/wiki/Menu)
