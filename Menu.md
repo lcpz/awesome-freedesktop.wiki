@@ -17,6 +17,7 @@ Variable | Meaning | Type | Default
 `before` | Entries to put before the retrieved ones | table | empty table
 `after` | Entries to put after the retrieved ones | table | empty table
 `skip_items` | [Entries not to be retrieved](https://github.com/lcpz/awesome-freedesktop/pull/3) | table | empty table
+`sub_menu` | [Set the generated menu in its own entry](https://github.com/lcpz/awesome-freedesktop/pull/10) | string or false | false
 
 ## Examples
 
