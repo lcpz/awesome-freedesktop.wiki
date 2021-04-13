@@ -13,7 +13,6 @@ mymainmenu = freedesktop.menu.build() -- this is an awful.menu
 
 Variable | Meaning | Type | Default
 --- | --- | --- | ---
-`icon_size` | Icons size | int | 16
 `before` | Entries to put before the retrieved ones | table | empty table
 `after` | Entries to put after the retrieved ones | table | empty table
 `skip_items` | [Entries not to be retrieved](https://github.com/lcpz/awesome-freedesktop/pull/3) | table | empty table
@@ -35,7 +34,7 @@ mymainmenu = freedesktop.menu.build()
 myawesomemenu = {
     { "hotkeys", function() return false, hotkeys_popup.show_help end },
     { "manual", terminal .. " -e man awesome" },
-    { "edit config", string.format("%s -e %s %s", terminal, editor, awesome.conffile) },
+    { "edit config", string.format("%s -e %s %s", terminal, editor_cmd, awesome.conffile) },
     { "restart", awesome.restart },
     { "quit", function() awesome.quit() end }
 }
