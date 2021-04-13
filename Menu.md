@@ -1,4 +1,4 @@
-A Freedesktop.org-compliant applications menu.
+A Freedesktop.org menu.
 
 # Awesome 4.x branch
 
