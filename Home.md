@@ -13,7 +13,11 @@ Installation
 git clone https://github.com/lcpz/awesome-freedesktop.git ~/.config/awesome/freedesktop
 ```
 
-Also available via [LuaRocks](https://luarocks.org/modules/copycat-killer/awesome-freedesktop).
+Also available via [LuaRocks](https://luarocks.org/modules/lcpz/awesome-freedesktop):
+
+```shell
+luarocks install lcpz/awesome-freedesktop
+```
 
 Usage
 --------
